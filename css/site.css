@@ -500,6 +500,7 @@ a.case-media:hover img, .case-row:hover .case-media img { transform: scale(1.04)
 .project-index a:hover { padding-inline: 1rem; background: var(--white); }
 .pi-logo { width: 56px; height: 56px; border-radius: 10px; background: var(--white); border: 1px solid var(--line); display: grid; place-items: center; overflow: hidden; }
 .pi-logo img { max-width: 80%; max-height: 80%; object-fit: contain; }
+.pi-logo b { font-size: .78rem; font-weight: 700; letter-spacing: .02em; color: var(--indigo-700); }
 .pi-name { font-size: 1.2rem; font-weight: 600; letter-spacing: -.02em; color: var(--navy-900); }
 .pi-sector { display: block; font-size: .78rem; color: var(--blue-500); font-weight: 500; letter-spacing: .02em; }
 .pi-desc { font-size: .92rem; color: var(--muted); }
